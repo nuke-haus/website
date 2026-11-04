@@ -1,0 +1,54 @@
+.main 
+{
+
+}
+
+.top2
+{
+	font-family: Courier New;
+	font-size: 16px;
+	text-align: center;
+	margin-left: auto;
+    margin-right: auto;
+	margin-bottom: 45px;
+	margin-top: 45px;
+}
+
+.top
+{
+	font-size: 20px;
+    font-family: Courier New;
+	text-align: center;
+	margin-left: auto;
+    margin-right: auto;
+	margin-bottom: 45px;
+	margin-top: 45px;
+}
+
+.noresize
+{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 10px;
+    border: 3px solid #111111;
+}
+
+.resize
+{
+    display: block;
+    margin: 5px auto;
+    max-height: 100%;
+    max-width: 100%;
+    border: 3px solid #111111;
+}
+
+body
+{
+    color: #000000;
+    background-color: #9ca7a8;
+	
+	height: 100vh;
+	
+	-webkit-font-smoothing: antialiased;
+}
