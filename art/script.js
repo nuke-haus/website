@@ -1,5 +1,12 @@
 
 const IMGS = [
+	"https://i.imgur.com/mvI6JyD.jpeg",
+	"https://i.imgur.com/bdtV4o0.png",
+	"https://i.imgur.com/NiLb8TA.png",
+	"https://i.imgur.com/xqX884q.png",
+	"https://i.imgur.com/wpGfEGs.png",
+	"https://i.imgur.com/3mEIglT.png",
+	"https://i.imgur.com/iVYrMx5.png",
 	"https://i.imgur.com/jx7dcvj.png",
 	"https://i.imgur.com/P4CdrVM.png",
 	"https://i.imgur.com/wBZqGfn.png",
