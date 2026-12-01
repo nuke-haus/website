@@ -93,7 +93,6 @@ addNote({
 	desc: ''
 });
 
-
 addNote({
 	id: 'sweet_orange',
 	name: 'SWEET ORANGE',
@@ -233,8 +232,8 @@ addNote({
 });
 
 addNote({
-	id: 'grape',
-	name: 'GRAPE',
+	id: 'davana',
+	name: 'DAVANA',
 	desc: ''
 });
 
@@ -317,6 +316,12 @@ addNote({
 });
 
 addNote({
+	id: 'salt',
+	name: 'SALT',
+	desc: ''
+});
+
+addNote({
 	id: 'ambergris',
 	name: 'AMBERGRIS',
 	desc: ''
@@ -395,6 +400,12 @@ addNote({
 });
 
 addNote({
+	id: 'clove',
+	name: 'CLOVE',
+	desc: ''
+});
+
+addNote({
 	id: 'cedar',
 	name: 'CEDAR',
 	desc: ''
@@ -439,9 +450,9 @@ addPerfume({
 	desc: ["SPEND ENOUGH TIME SPRINTING TOWARDS THE MIRAGE AND YOU WILL EVENTUALLY FIGURE IT OUT."],
 	image: 'img/perfume/fata_morgana.png',
 	bigImage: 'https://i.imgur.com/Cu765JD.png',
-	topNotes: [note('lemon')],
-	heartNotes: [note('elemi')],
-	baseNotes: [note('benzoin')],
+	topNotes: [note('petitgrain'), note('lemon'), note('green_mandarin'), note('pineapple')],
+	heartNotes: [note('davana'), note('jasmine'), note('linden_blossom')],
+	baseNotes: [note('clary_sage'), note('amyris_wood'), note('labdanum'), note('ambrette_seed'), note('salt'), note('sand')],
 	dynamicScore: 0, // 0 is linear, 10 is dynamic
 	complexityScore: 10, // 0 is minimalist, 10 is complex
 	genderScore: 8, // 0 is male, 10 is female. 
@@ -461,9 +472,9 @@ addPerfume({
 	],
 	image: 'img/perfume/atlas_null.png',
 	bigImage: 'https://i.imgur.com/AcL7vje.png',
-	topNotes: [note('petitgrain')],
-	heartNotes: [note('rose')],
-	baseNotes: [note('labdanum')],
+	topNotes: [note('petitgrain'), note('green_apple')],
+	heartNotes: [note('rose'), note('star_anise'), note('clove'), note('gurjun_balsam')],
+	baseNotes: [note('labdanum'), note('tobacco'), note('saffron'), note('black_frankincense'), note('vetiver'), note('benzoin'), note('dark_patchouli'), note('siam_wood')],
 	dynamicScore: 2, // 0 is linear, 10 is dynamic
 	complexityScore: 7, // 0 is minimalist, 10 is a lot of notes
 	genderScore: 8, // 0 is male, 10 is female. 
@@ -477,7 +488,7 @@ addPerfume({
 	number: '003',
 	trilogy: '001',
 	name: 'PASSION AND DELIRIUM',
-	desc: ["THIS CONCEPT WAS BORNE FROM FASCINATION, ABANDONED, THEN REDISCOVERED DURING A PERIOD OF KATABASIS.", 
+	desc: ["THIS CONCEPT WAS BORNE FROM FASCINATION, ABANDONED, THEN REDISCOVERED DURING A PERIOD OF PERSONAL KATABASIS.", 
 		"IF EVER YOU ARE LOST, LOOK FOR THE TRAIL OF PASSION YOU LEFT BEHIND.",
 		"IT IS ALL STILL IN ITS PLACE, EXACTLY AS YOU LEFT IT."
 	],
