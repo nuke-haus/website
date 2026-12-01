@@ -76,10 +76,23 @@ addNote({
 });
 
 addNote({
+	id: 'cistus',
+	name: 'CISTUS',
+	desc: ''
+});
+
+addNote({
 	id: 'pineapple',
 	name: 'PINEAPPLE',
 	desc: ''
 });
+
+addNote({
+	id: 'dark_patchouli',
+	name: 'DARK PATCHOULI',
+	desc: ''
+});
+
 
 addNote({
 	id: 'sweet_orange',
@@ -470,9 +483,9 @@ addPerfume({
 	],
 	image: 'img/perfume/deep_hex.png',
 	bigImage: 'https://i.imgur.com/zxD9adx.png',
-	topNotes: [note('plum')],
-	heartNotes: [note('violet')],
-	baseNotes: [note('cypriol')],
+	topNotes: [note('cistus')],
+	heartNotes: [note('violet'), note('plum'), note('blackcurrant')],
+	baseNotes: [note('cypriol'), note('dark_patchouli'), note('labdanum'), note('choya_raal'), note('orris_root'), note('tobacco')],
 	dynamicScore: 2, // 0 is linear, 10 is dynamic
 	complexityScore: 7, // 0 is minimalist, 10 is a lot of notes
 	genderScore: 8, // 0 is male, 10 is female. 
