@@ -454,7 +454,7 @@ addPerfume({
 	id: 'deep_hex',
 	number: '003',
 	trilogy: '001',
-	name: 'DEEP HEX',
+	name: 'PASSION AND DELIRIUM',
 	desc: [],
 	image: 'img/perfume/deep_hex.png',
 	bigImage: 'https://i.imgur.com/zxD9adx.png',
