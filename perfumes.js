@@ -58,6 +58,13 @@ function note(name, strength) {
 	}
 }
 
+function note(name) {
+	return {
+		note: NH.getNote(name),
+		strength: 1
+	}
+}
+
 // -------------------------------------------------
 //  NOTES
 // -------------------------------------------------
@@ -417,12 +424,12 @@ addPerfume({
 	number: '001',
 	trilogy: '001',
 	name: 'FATA MORGANA',
-	desc: [],
+	desc: ["SPEND ENOUGH TIME SPRINTING TOWARDS THE MIRAGE AND YOU WILL EVENTUALLY FIGURE IT OUT."],
 	image: 'img/perfume/fata_morgana.png',
 	bigImage: 'https://i.imgur.com/Cu765JD.png',
-	topNotes: [note('lemon', NORMAL)],
-	heartNotes: [note('elemi', NORMAL)],
-	baseNotes: [note('benzoin', NORMAL)],
+	topNotes: [note('lemon')],
+	heartNotes: [note('elemi')],
+	baseNotes: [note('benzoin')],
 	dynamicScore: 0, // 0 is linear, 10 is dynamic
 	complexityScore: 10, // 0 is minimalist, 10 is complex
 	genderScore: 8, // 0 is male, 10 is female. 
@@ -436,12 +443,14 @@ addPerfume({
 	number: '002',
 	trilogy: '001',
 	name: 'ATLAS',
-	desc: [],
+	desc: ["SOMETIMES YOU DON'T NEED A MAP TO KNOW WHERE YOU'RE GOING.",
+		"THE JOURNEY IS YOUR ATLAS."
+	],
 	image: 'img/perfume/atlas_null.png',
 	bigImage: 'https://i.imgur.com/AcL7vje.png',
-	topNotes: [note('petitgrain', NORMAL)],
-	heartNotes: [note('rose', NORMAL)],
-	baseNotes: [note('labdanum', NORMAL)],
+	topNotes: [note('petitgrain')],
+	heartNotes: [note('rose')],
+	baseNotes: [note('labdanum')],
 	dynamicScore: 2, // 0 is linear, 10 is dynamic
 	complexityScore: 7, // 0 is minimalist, 10 is a lot of notes
 	genderScore: 8, // 0 is male, 10 is female. 
@@ -455,12 +464,14 @@ addPerfume({
 	number: '003',
 	trilogy: '001',
 	name: 'PASSION AND DELIRIUM',
-	desc: [],
+	desc: ["A FRAGRANCE CONCEPT BORNE FROM PASSION, THEN REDISCOVERED DURING MY PERSONAL KATABASIS.", 
+		"IF EVER YOU ARE LOST, LOOK FOR THE TRAIL OF PASSIONS YOU LEFT BEHIND.",
+		"IT IS ALL STILL THERE, UNDILUTED, EXACTLY AS YOU LEFT IT."],
 	image: 'img/perfume/deep_hex.png',
 	bigImage: 'https://i.imgur.com/zxD9adx.png',
-	topNotes: [note('plum', NORMAL)],
-	heartNotes: [note('violet', NORMAL)],
-	baseNotes: [note('cypriol', NORMAL)],
+	topNotes: [note('plum')],
+	heartNotes: [note('violet')],
+	baseNotes: [note('cypriol')],
 	dynamicScore: 2, // 0 is linear, 10 is dynamic
 	complexityScore: 7, // 0 is minimalist, 10 is a lot of notes
 	genderScore: 8, // 0 is male, 10 is female. 
