@@ -479,8 +479,8 @@ addPerfume({
 	image: 'img/perfume/atlas_null.png',
 	bigImage: 'https://i.imgur.com/AcL7vje.png',
 	topNotes: [note('petitgrain'), note('green_apple')],
-	heartNotes: [note('rose'), note('star_anise'), note('clove'), note('gurjun_balsam')],
-	baseNotes: [note('labdanum'), note('tobacco'), note('saffron'), note('black_frankincense'), note('vetiver'), note('benzoin'), note('dark_patchouli'), note('siam_wood')],
+	heartNotes: [note('rose'), note('saffron'), note('star_anise'), note('clove'), note('gurjun_balsam')],
+	baseNotes: [note('labdanum'), note('tobacco'), note('black_frankincense'), note('vetiver'), note('benzoin'), note('dark_patchouli'), note('siam_wood')],
 	dynamicScore: 2, // 0 is linear, 10 is dynamic
 	complexityScore: 7, // 0 is minimalist, 10 is a lot of notes
 	genderScore: 8, // 0 is male, 10 is female. 
