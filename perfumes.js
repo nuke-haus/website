@@ -466,7 +466,7 @@ addPerfume({
 	number: '002',
 	trilogy: '001',
 	name: 'ATLAS',
-	desc: ["SOMETIMES YOU ALREADY KNOW THE DESTINATION, EVEN IF YOUR PROGRESS IS ERRATIC.",
+	desc: ["SOMETIMES YOU ALREADY KNOW THE DESTINATION, EVEN IF YOUR PATH IS MEANDERING.",
 		"THE DEAD ENDS ARE PART OF THE JOURNEY.",
 		"THE JOURNEY IS YOUR ATLAS."
 	],
@@ -490,5 +490,5 @@ addPerfume({
 	bigImage: 'https://i.imgur.com/zxD9adx.png',
 	topNotes: [note('cistus')],
 	heartNotes: [note('violet'), note('plum'), note('ivy')],
-	baseNotes: [note('cypriol'), note('musk'), note('labdanum'), note('choya_raal'), note('tobacco')]
+	baseNotes: [note('cypriol'), note('labdanum'), note('tobacco'), note('choya_raal'), note('musk')]
 });
