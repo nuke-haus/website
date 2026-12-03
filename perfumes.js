@@ -458,13 +458,7 @@ addPerfume({
 	bigImage: 'https://i.imgur.com/Cu765JD.png',
 	topNotes: [note('petitgrain'), note('lemon'), note('green_mandarin'), note('pineapple')],
 	heartNotes: [note('davana'), note('jasmine'), note('linden_blossom')],
-	baseNotes: [note('clary_sage'), note('amyris_wood'), note('labdanum'), note('ambrette_seed'), note('salt')],
-	dynamicScore: 0, // 0 is linear, 10 is dynamic
-	complexityScore: 10, // 0 is minimalist, 10 is complex
-	genderScore: 8, // 0 is male, 10 is female. 
-	sillageScore: 8, // 0 is skin scent, 10 is nuclear
-	longevityScore: 7, // 0 is trash, 10 is forever
-	weatherScore: 3 // 0 is dead of winter, 10 is hottest day of summer
+	baseNotes: [note('clary_sage'), note('amyris_wood'), note('labdanum'), note('ambrette_seed'), note('salt')]
 });
 
 addPerfume({
@@ -480,13 +474,7 @@ addPerfume({
 	bigImage: 'https://i.imgur.com/AcL7vje.png',
 	topNotes: [note('petitgrain'), note('green_apple')],
 	heartNotes: [note('rose'), note('saffron'), note('star_anise'), note('clove'), note('gurjun_balsam')],
-	baseNotes: [note('labdanum'), note('tobacco'), note('black_frankincense'), note('vetiver'), note('benzoin'), note('dark_patchouli'), note('siam_wood')],
-	dynamicScore: 2, // 0 is linear, 10 is dynamic
-	complexityScore: 7, // 0 is minimalist, 10 is a lot of notes
-	genderScore: 8, // 0 is male, 10 is female. 
-	sillageScore: 8, // 0 is skin scent, 10 is nuclear
-	longevityScore: 7, // 0 is trash, 10 is forever
-	weatherScore: 3 // 0 is dead of winter, 10 is hottest day of summer
+	baseNotes: [note('labdanum'), note('tobacco'), note('black_frankincense'), note('vetiver'), note('benzoin'), note('dark_patchouli'), note('siam_wood')]
 });
 
 addPerfume({
@@ -501,12 +489,6 @@ addPerfume({
 	image: 'img/perfume/deep_hex.png',
 	bigImage: 'https://i.imgur.com/zxD9adx.png',
 	topNotes: [note('cistus')],
-	heartNotes: [note('violet'), note('plum'), note('blackcurrant')],
-	baseNotes: [note('cypriol'), note('dark_patchouli'), note('labdanum'), note('choya_raal'), note('orris_root'), note('tobacco')],
-	dynamicScore: 2, // 0 is linear, 10 is dynamic
-	complexityScore: 7, // 0 is minimalist, 10 is a lot of notes
-	genderScore: 8, // 0 is male, 10 is female. 
-	sillageScore: 8, // 0 is skin scent, 10 is nuclear
-	longevityScore: 7, // 0 is trash, 10 is forever
-	weatherScore: 3 // 0 is dead of winter, 10 is hottest day of summer
+	heartNotes: [note('violet'), note('plum'), note('ivy')],
+	baseNotes: [note('cypriol'), note('musk'), note('labdanum'), note('choya_raal'), note('tobacco')]
 });
