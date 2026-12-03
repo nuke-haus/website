@@ -458,7 +458,7 @@ addPerfume({
 	bigImage: 'https://i.imgur.com/Cu765JD.png',
 	topNotes: [note('petitgrain'), note('lemon'), note('green_mandarin'), note('pineapple')],
 	heartNotes: [note('davana'), note('jasmine'), note('linden_blossom')],
-	baseNotes: [note('clary_sage'), note('amyris_wood'), note('labdanum'), note('ambrette_seed'), note('salt'), note('sand')],
+	baseNotes: [note('clary_sage'), note('amyris_wood'), note('labdanum'), note('ambrette_seed'), note('salt')],
 	dynamicScore: 0, // 0 is linear, 10 is dynamic
 	complexityScore: 10, // 0 is minimalist, 10 is complex
 	genderScore: 8, // 0 is male, 10 is female. 
