@@ -22,8 +22,6 @@ export default class Page extends React.Component {
 			);
 		}
 
-		console.log(NH);
-
 		return (
 			<>
 				<div className="header">

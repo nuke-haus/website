@@ -161,10 +161,10 @@
 				let perfumes = null;
 				let about = null;
 				let details = null;
+				const elements = [];
 
 				if (this.state.currentNav == this.NAV_PARFUMS) { // PERFUME DISPLAY
 
-					const elements = [];
 					let filter = null;
 
 					if (this.state.showFilter === true) {
@@ -304,9 +304,7 @@
 							</div>
 						);
 					}
-
 					
-
 				} else if (this.state.currentNav == this.NAV_DETAILS) { // PERFUME DETAILS DISPLAY
 
 					//{this._renderMeter("MASCULINE", "FEMININE", this.state.currentPerfume.genderScore)}
@@ -317,6 +315,7 @@
 					//{this._renderMeter("COLD WEATHER", "HOT WEATHER", this.state.currentPerfume.weatherScore)}
 					const descElements = [];
 					let count = 0;
+
 					for (let str of this.state.currentPerfume.desc) {
 						count++;
 						descElements.push(
@@ -336,6 +335,7 @@
 						//	<div className="trilogybreak" key={"descbr" + count}/>
 						//);
 					}
+
 					const descElement = (
 						<div className="perfumedescbox">
 							{descElements}
@@ -360,6 +360,56 @@
 							</div>
 						</React.Fragment>
 					);
+
+					let currentTrilogy = null;
+					for (let perfume of NH.perfumes || []) {
+						if (perfume.trilogy != currentTrilogy) {
+							currentTrilogy = perfume.trilogy;
+							const trilogy = getTrilogy(currentTrilogy);
+							const underline = (this.state.currentTrilogy != null && currentTrilogy === this.state.currentTrilogy.number)
+								? "underlined"
+								: "";
+							elements.push(
+								<div className="perfumenamebox" key={"trilogy" + perfume.id} onMouseOver={() => this._onTrilogyHover(trilogy)}>
+									<div className={"perfumenameleft " + underline}>{"TRILOGY " + currentTrilogy}</div>
+									<div className={"perfumenameright " + underline}>{trilogy.name}</div>
+								</div>
+							);
+						}
+						const underline = (perfume.id === this.state.currentPerfume.id && !this._isMobileBrowser())
+							? "underlined"
+							: "";
+						elements.push(
+							<div className="perfumenamebox" key={perfume.id} onMouseOver={() => this._onPerfumeHover(perfume)} onClick={() => this._onPerfumeClick(perfume, this.NAV_DETAILS)}>
+								<div className={"perfumenameleft " + underline}>{perfume.number}</div>
+								<div className={"perfumenameright " + underline}>{perfume.name}</div>
+							</div>
+						);
+					}
+
+					if (this._isMobileBrowser()) {
+						perfumes = (
+							<div className="perfumeouter">
+								<div className="perfumelistcontainermobile">
+									{elements}
+								</div>
+								<div className="perfumecontainer">
+									{details}
+								</div>
+							</div>
+						);
+					} else {
+						perfumes = (
+							<div className="perfumeouter">
+								<div className="perfumelistcontainer">
+									{elements}
+								</div>
+								<div className="perfumecontainer">
+									{details}
+								</div>
+							</div>
+						);
+					}
 
 				} else { // ABOUT DISPLAY
 

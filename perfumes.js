@@ -466,9 +466,8 @@ addPerfume({
 	number: '002',
 	trilogy: '001',
 	name: 'ATLAS',
-	desc: ["SOMETIMES YOU ALREADY KNOW THE DESTINATION, EVEN IF YOUR PATH IS MEANDERING.",
-		"THE DEAD ENDS ARE PART OF THE JOURNEY.",
-		"THE JOURNEY IS YOUR ATLAS."
+	desc: ["IT ALWAYS JUST STARTS OUT AS A VAGUE SCRIBBLE, A DUBIOUS HYPOTHESIS.",
+		"NOT THIS ONE, THOUGH."
 	],
 	image: 'img/perfume/atlas_null.png',
 	bigImage: 'https://i.imgur.com/AcL7vje.png',
