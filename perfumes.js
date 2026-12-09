@@ -466,8 +466,8 @@ addPerfume({
 	number: '002',
 	trilogy: '001',
 	name: 'ATLAS',
-	desc: ["IT ALWAYS JUST STARTS OUT AS A VAGUE SCRIBBLE, A DUBIOUS HYPOTHESIS.",
-		"NOT THIS ONE, THOUGH."
+	desc: ["WITH EVERY WRONG TURN, THE ATLAS TOOK FORM.",
+		"HOW COULD YOU MAP THE UNKNOWN IF YOU NEVER WANDERED?"
 	],
 	image: 'img/perfume/atlas_null.png',
 	bigImage: 'https://i.imgur.com/AcL7vje.png',
