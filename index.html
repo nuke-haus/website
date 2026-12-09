@@ -380,7 +380,7 @@
 								? "underlined"
 								: "";
 							elements.push(
-								<div className="perfumenamebox" key={"trilogy" + perfume.id} onMouseOver={() => this._onTrilogyHover(trilogy)}>
+								<div className="perfumenamebox" key={"trilogy" + perfume.id} onMouseOver={() => this._onTrilogyHover(trilogy)} onClick={() => this._onTrilogyClick(trilogy, this.NAV_PARFUMS)}>
 									<div className={"perfumenameleft " + underline}>{"TRILOGY " + currentTrilogy}</div>
 									<div className={"perfumenameright " + underline}>{trilogy.name}</div>
 								</div>
