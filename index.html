@@ -72,16 +72,17 @@
 			}
 			
 			_onPerfumeHover(perfume) {
-				this.setState({currentNav: "FRAGRANCES", currentPerfume: perfume, currentTrilogy: null});
+				if (this.state.currentNav != "FRAGRANCES") {
+					return;
+				}
+				this.setState({currentPerfume: perfume, currentTrilogy: null});
 			}
 
 			_onTrilogyHover(trilogy) {
-				if (this.state.currentNav == this.NAV_DETAILS) {
-					this.setState({currentNav: "FRAGRANCES", currentPerfume: {}, currentTrilogy: trilogy});
+				if (this.state.currentNav != "FRAGRANCES") {
+					return;
 				}
-				else {
-					this.setState({currentPerfume: {}, currentTrilogy: trilogy});
-				}
+				this.setState({currentPerfume: {}, currentTrilogy: trilogy});
 			}
 
 			_onPerfumeClick(perfume, nav) {
