@@ -78,6 +78,10 @@
 				this.setState({currentPerfume: perfume, currentTrilogy: null});
 			}
 
+			_onPerfumeClick(perfume, nav) {
+				this.setState({currentPerfume: perfume, currentNav: nav});
+			}
+
 			_onTrilogyHover(trilogy) {
 				if (this.state.currentNav != "FRAGRANCES") {
 					return;
@@ -85,8 +89,8 @@
 				this.setState({currentPerfume: {}, currentTrilogy: trilogy});
 			}
 
-			_onPerfumeClick(perfume, nav) {
-				this.setState({currentPerfume: perfume, currentNav: nav});
+			_onTrilogyClick(trilogy, nav) {
+				this.setState({currentPerfume: {}, currentTrilogy: trilogy, currentNav: "FRAGRANCES"});
 			}
 
 			_onNavClick(id) {
@@ -269,7 +273,7 @@
 								? "underlined"
 								: "";
 							elements.push(
-								<div className="perfumenamebox" key={"trilogy" + perfume.id} onMouseOver={() => this._onTrilogyHover(trilogy)}>
+								<div className="perfumenamebox" key={"trilogy" + perfume.id} onMouseOver={() => this._onTrilogyHover(trilogy)} onClick={() => this._onTrilogyClick(trilogy, this.NAV_PARFUMS)}>
 									<div className={"perfumenameleft " + underline}>{"TRILOGY " + currentTrilogy}</div>
 									<div className={"perfumenameright " + underline}>{trilogy.name}</div>
 								</div>
