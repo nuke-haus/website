@@ -76,7 +76,12 @@
 			}
 
 			_onTrilogyHover(trilogy) {
-				this.setState({currentPerfume: {}, currentTrilogy: trilogy});
+				if (this.state.currentNav == this.NAV_DETAILS) {
+					this.setState({currentNav: NAV_PARFUMS, currentPerfume: {}, currentTrilogy: trilogy});
+				}
+				else {
+					this.setState({currentPerfume: {}, currentTrilogy: trilogy});
+				}
 			}
 
 			_onPerfumeClick(perfume, nav) {
