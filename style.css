@@ -184,7 +184,8 @@ input[type="checkbox"]:checked::before {
 
 .perfumecontainer
 {
-    display: flex;
+    display: block;
+    float: right;
     align-items: center;
     justify-content: center;
 }
@@ -245,7 +246,7 @@ input[type="checkbox"]:checked::before {
 
 .perfumeouter
 {
-    display: block;
+    display: flex;
     margin: auto;
 }
 
