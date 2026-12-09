@@ -186,6 +186,7 @@ input[type="checkbox"]:checked::before {
 {
     display: block;
     float: right;
+    margin: auto;
     align-items: center;
     justify-content: center;
 }
