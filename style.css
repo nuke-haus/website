@@ -462,7 +462,7 @@ input[type="checkbox"]:checked::before {
 
 body
 {
-    font-size: 34px;
+    font-size: 18px;
     /*font-family: 'Work Sans', sans-serif;*/
     font-family: 'Barlow Semi Condensed', sans-serif;
   	/*text-shadow: 3px 3px 1px #4e6258;*/
@@ -473,5 +473,22 @@ body
     height: 100vh;
     margin: 0;
 	
-	  -webkit-font-smoothing: antialiased;
+	-webkit-font-smoothing: antialiased;
+}
+
+@media (min-width: 768px) {
+    body {
+         font-size: 34px;
+        /*font-family: 'Work Sans', sans-serif;*/
+        font-family: 'Barlow Semi Condensed', sans-serif;
+        /*text-shadow: 3px 3px 1px #4e6258;*/
+        
+        color: #000000;
+        background-color: #6f8c7d;
+        
+        height: 100vh;
+        margin: 0;
+        
+        -webkit-font-smoothing: antialiased;
+    }
 }
