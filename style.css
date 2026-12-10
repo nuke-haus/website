@@ -142,7 +142,7 @@ input[type="checkbox"]:checked::before {
     margin: auto;
     align-items: center;
     justify-content: center;
-    width: 250px;
+    width: 200px;
 }
 
 .perfumedesccontainer
@@ -402,7 +402,7 @@ input[type="checkbox"]:checked::before {
 
 .detailstitle
 {
-    font-size: 22px;
+    font-size: 14px;
     text-align: center;
     margin: 5px;
 }
