@@ -520,6 +520,16 @@ body
         margin: 30px;
     }
 
+    .perfumecontainer
+    {
+        display: block;
+        float: right;
+        margin: auto;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+    }
+
     .trilogy
     {
         width: 626px;
