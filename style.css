@@ -429,7 +429,7 @@ input[type="checkbox"]:checked::before {
     width: 150px;
     background-color: #89ad9b;
     box-shadow: 5px 5px #4e6258;
-    margin: 10px auto;
+    margin: 4px auto;
     padding: 8px;
 }
 
