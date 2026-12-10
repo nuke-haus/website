@@ -142,7 +142,7 @@ input[type="checkbox"]:checked::before {
     margin: auto;
     align-items: center;
     justify-content: center;
-    width: 300px;
+    width: 250px;
 }
 
 .perfumedesccontainer
@@ -234,7 +234,7 @@ input[type="checkbox"]:checked::before {
 }
 
 .note {
-    padding: 10px 12px;
+    padding: 4px 4px;
 }
 
 .metercontainer {
@@ -484,6 +484,11 @@ body
         margin-left: 45px;
         margin-right: 45px;
         cursor: pointer;
+    }
+
+    .note 
+    {
+        padding: 10px 12px;
     }
 
     .detailstitle
