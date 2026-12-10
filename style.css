@@ -381,7 +381,7 @@ input[type="checkbox"]:checked::before {
 }
 
 .notename1 {
-    font-size: 28px;
+    font-size: 12px;
 }
 
 .notename2 {
@@ -402,7 +402,7 @@ input[type="checkbox"]:checked::before {
 
 .detailstitle
 {
-    font-size: 66px;
+    font-size: 22px;
     text-align: center;
     margin: 30px;
 }
@@ -424,13 +424,13 @@ input[type="checkbox"]:checked::before {
 }
 
 .trilogy
-    {
-        width: 300px;
-        background-color: #89ad9b;
-        box-shadow: 5px 5px #4e6258;
-        margin: 15px auto;
-        padding: 8px;
-    }
+{
+    width: 150px;
+    background-color: #89ad9b;
+    box-shadow: 5px 5px #4e6258;
+    margin: 15px auto;
+    padding: 8px;
+}
 
 .trilogytitle
 {
@@ -484,6 +484,18 @@ body
         margin-left: 45px;
         margin-right: 45px;
         cursor: pointer;
+    }
+
+    .notename1 
+    {
+        font-size: 28px;
+    }
+
+    .detailstitle
+    {
+        font-size: 66px;
+        text-align: center;
+        margin: 30px;
     }
 
     .trilogy
