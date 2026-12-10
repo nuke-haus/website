@@ -222,7 +222,7 @@ input[type="checkbox"]:checked::before {
 
 .perfumelistcontainermobile {
     /*text-shadow: 2px 2px 1px #4e6258;*/
-    font-size: 36px;
+    font-size: 16px;
     margin: 30px;
     background-color: #89ad9b;
     box-shadow: 5px 5px #4e6258;
@@ -280,18 +280,6 @@ input[type="checkbox"]:checked::before {
 
 .note {
     padding: 10px 12px;
-}
-
-.notename1 {
-    font-size: 28px;
-}
-
-.notename2 {
-    font-size: 34px;
-}
-
-.notename3 {
-    font-size: 40px;
 }
 
 .metercontainer {
@@ -437,6 +425,18 @@ input[type="checkbox"]:checked::before {
     font-size: 12px;
 }
 
+.notename1 {
+    font-size: 28px;
+}
+
+.notename2 {
+    font-size: 34px;
+}
+
+.notename3 {
+    font-size: 40px;
+}
+
 .detailscontainer
 {
     width: 90%;
@@ -478,7 +478,7 @@ body
 
 @media (min-width: 768px) {
     body {
-         font-size: 34px;
+        font-size: 34px;
         /*font-family: 'Work Sans', sans-serif;*/
         font-family: 'Barlow Semi Condensed', sans-serif;
         /*text-shadow: 3px 3px 1px #4e6258;*/
