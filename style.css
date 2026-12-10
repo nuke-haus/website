@@ -142,7 +142,7 @@ input[type="checkbox"]:checked::before {
     margin: auto;
     align-items: center;
     justify-content: center;
-    width: 100%;
+    width: 300px;
 }
 
 .perfumedesccontainer
@@ -166,7 +166,7 @@ input[type="checkbox"]:checked::before {
     /*text-shadow: 2px 2px 1px #4e6258;*/
     width: 600px;
     height: 100%;
-    margin: 15px;
+    margin: 10px;
     padding: 4px;
     float: left;
     background-color: #89ad9b;
@@ -178,6 +178,7 @@ input[type="checkbox"]:checked::before {
     font-size: 10px;
     margin: 10px;
     width: 300px;
+    align-self: flex-start;
     float: left;
     background-color: #89ad9b;
     box-shadow: 5px 5px #4e6258;
@@ -207,12 +208,11 @@ input[type="checkbox"]:checked::before {
     margin: auto;
 }
 
-.notecontainer {
-    /*text-shadow: 2px 2px 1px #4e6258;*/
-    width: 80%;
+.notecontainer 
+{
     height: 100%;
     padding-top: 20px;
-    margin: 30px auto;
+    margin: 10px auto;
     background-color: #89ad9b;
     box-shadow: 5px 5px #4e6258;
 }
@@ -404,7 +404,7 @@ input[type="checkbox"]:checked::before {
 {
     font-size: 22px;
     text-align: center;
-    margin: 30px;
+    margin: 5px;
 }
 
 .detailsdesc
@@ -428,7 +428,7 @@ input[type="checkbox"]:checked::before {
     width: 150px;
     background-color: #89ad9b;
     box-shadow: 5px 5px #4e6258;
-    margin: 15px auto;
+    margin: 10px auto;
     padding: 8px;
 }
 
@@ -486,6 +486,23 @@ body
         cursor: pointer;
     }
 
+    .detailstitle
+    {
+        font-size: 22px;
+        text-align: center;
+        margin: 30px;
+    }
+
+    .notecontainer 
+    {
+        width: 80%;
+        height: 100%;
+        padding-top: 20px;
+        margin: 30px auto;
+        background-color: #89ad9b;
+        box-shadow: 5px 5px #4e6258;
+    }
+
     .notename1 
     {
         font-size: 28px;
@@ -503,7 +520,7 @@ body
         width: 626px;
         background-color: #89ad9b;
         box-shadow: 5px 5px #4e6258;
-        margin: 15px auto;
+        margin: 10px auto;
         padding: 8px;
     }
 
