@@ -223,7 +223,9 @@ input[type="checkbox"]:checked::before {
 .perfumelistcontainermobile {
     /*text-shadow: 2px 2px 1px #4e6258;*/
     font-size: 16px;
-    margin: 30px;
+    margin: 10px;
+    width: 600px;
+    float: left;
     background-color: #89ad9b;
     box-shadow: 5px 5px #4e6258;
 }
@@ -475,6 +477,14 @@ body
 }
 
 @media (min-width: 768px) {
+    .topbutton
+    {
+        font-size: 24px;
+        margin-left: 22px;
+        margin-right: 22px;
+        cursor: pointer;
+    }
+
     body 
     {
         font-size: 34px;
