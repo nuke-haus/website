@@ -99,14 +99,6 @@ input[type="checkbox"]:checked::before {
 	width: 100%;
 }
 
-.topbutton
-{
-    font-size: 66px;
-    margin-left: 45px;
-    margin-right: 45px;
-    cursor: pointer;
-}
-
 .underlined 
 {
     text-decoration: underline;
@@ -462,6 +454,14 @@ input[type="checkbox"]:checked::before {
     margin-top: 50px;
 }
 
+.topbutton
+{
+    font-size: 24px;
+    margin-left: 22px;
+    margin-right: 22px;
+    cursor: pointer;
+}
+
 body
 {
     font-size: 18px;
@@ -479,9 +479,9 @@ body
 @media (min-width: 768px) {
     .topbutton
     {
-        font-size: 24px;
-        margin-left: 22px;
-        margin-right: 22px;
+        font-size: 66px;
+        margin-left: 45px;
+        margin-right: 45px;
         cursor: pointer;
     }
 
